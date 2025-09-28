@@ -45,12 +45,13 @@ curl http://localhost:3000/api/posts
    - Build Command: `npm install`
    - Start Command: `npm start`
 6. Click **Create Web Service**.
-7. Wait for build & deploy to complete. Render will provide a URL like 
+7. Wait for build & deploy to complete. Render will provide a URL like
+8. https://socialapi-xj8s.onrender.com/
 
-8. Test endpoints with Postman / curl against the live URL:
+9. Test endpoints with Postman / curl against the live URL:
    - `POST https://<your-service>.onrender.com/api/posts`
    - `GET https://<your-service>.onrender.com/api/posts`
-9. Take screenshots for submission: Postman test showing 201 response, Render dashboard showing successful deploy, and the live API URL served. Replace the placeholder `screenshots.pdf` with your screenshots PDF before submitting.
+10. Take screenshots for submission: Postman test showing 201 response, Render dashboard showing successful deploy, and the live API URL served. Replace the placeholder `screenshots.pdf` with your screenshots PDF before submitting.
 
 ## Notes / Error handling
 - If `data/posts.json` is missing, the server will create it automatically.
@@ -71,4 +72,4 @@ Good luck! If you want, I can also:
 - Push this to a GitHub repository for you (I can't access your GitHub without auth, but I can provide the exact `git` commands to run).
 - Help craft the Postman tests and exact screenshot checklist.
 
-GitHub Link: 
+GitHub Link: https://github.com/KNSJAYRAM/Socialapi.git
